@@ -12,6 +12,7 @@ import { shortHex } from '@/lib/chain';
 import { InvoiceList } from './InvoiceList';
 import { LearningPrompt } from './Memory';
 import { ProposalCard } from './ProposalCard';
+import { DemoReset } from './DemoReset';
 
 type Err = { message: L10n; detail?: string };
 
@@ -254,6 +255,7 @@ export function TreasuryView({ company, onOpenMemory }: { company: string; onOpe
 
       <InvoiceList treasury={state} company={company} onPaid={reload} announce={announce} />
       <LearningPrompt onOpenMemory={onOpenMemory} />
+      <DemoReset />
     </div>
   );
 }
