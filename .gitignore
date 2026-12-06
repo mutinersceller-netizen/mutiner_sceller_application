@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+.env
+.env.local
+.env*.local
+artifacts
+cache
+typechain-types
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+.DS_Store
