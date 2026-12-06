@@ -6,7 +6,7 @@ Companies park idle cash in a safe instrument (a 5.2% APY money-market vault) an
 
 Everything on-chain is real: the vault deposit, the token mint and burn, and the audit log are testnet transactions, and every hash, balance and status in the UI is read from the chain or the mirror node. The bank (SPEI/ACH), the incoming invoices, USDC (a mock token) and the yield are simulated. The UI labels each of them **Simulado / Simulated**.
 
-- Live demo: [`https://<your-app>.vercel.app`](https://mutiner-sceller-application.vercel.app) (no login)
+- Live demo: [`(https://mutiner-sceller-application.vercel.app)`](https://mutiner-sceller-application.vercel.app) (no login)
 
 
 ---
